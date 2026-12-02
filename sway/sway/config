@@ -37,7 +37,8 @@ exec nm-applet --indicator
 exec /usr/lib/polkit-kde-authentication-agent-1
 exec mako
 exec mkdir -p ~/Pictures/Screenshots
-
+exec swayosd-server
+exec /usr/lib/pam_kwallet_init
 
 ### Idle management
 
